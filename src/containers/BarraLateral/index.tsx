@@ -1,3 +1,4 @@
+import BotaoAdc from '../../components/BotaoAdd'
 import Contatos from '../../components/FiltroContatos'
 import * as S from './styles'
 
@@ -6,25 +7,29 @@ const BarraLateral = () => (
     <S.Header>Contatos</S.Header>
 
     <S.TopArea>
-      <S.Campo type="text" placeholder="Buscar..." />
-      <S.Botao>+ Novo contato</S.Botao>
+      <S.Campo placeholder="Buscar..." />
+      <BotaoAdc />
     </S.TopArea>
 
     <S.ListaContatos>
       <Contatos
-        nome="🖤 Roberto Jefferson"
+        nome="🖤 Roberto Jefferson †"
         email="jeff_xd00@hotmail.com"
         telefone="85991199258"
       />
 
       <Contatos
         nome="💜 Ayrlany Kessia"
-        email="carlos@email.com"
+        email="Ayrlany@email.com"
         telefone="85984624259"
-        ativo
+        $ativo
       />
 
-      <Contatos nome="👪 Sophie Jolyne " email="maria@email.com" />
+      <Contatos nome="Jolyne" email="Jolyne@email.com" />
+      <Contatos nome="👨‍👩‍👧 Sophie" email="Sophie@email.com" />
+      <Contatos nome="👨‍👩‍👦 Noah" email="Noah@email.com" />
+      <Contatos nome="👨‍👩‍👦 Theo" email="Theo@email.com" />
+      <Contatos nome="👨‍👩‍👦 Simon" email="Simon@email.com" />
     </S.ListaContatos>
   </S.Aside>
 )
